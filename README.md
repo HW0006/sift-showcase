@@ -10,9 +10,9 @@ Built by Heidi in partnership with Claude. This page is a summary; the code is i
 
 ## What it is / 這是什麼
 
-A search library in Rust: the layer that applicant tracking systems (ATS), Lucene and Elasticsearch are built on. It turns every document into words, builds an index, and answers searches like `python bsn -java` or `"registered nurse"` in microseconds.
+A search tool, like the search box on a job website. You type what you're looking for, such as "a nurse who knows Python, but not Java", and it finds the matching documents out of 100,000 in the blink of an eye, in English or Chinese. Hiring software and big search engines are built on top of tools like this.
 
-用 Rust 寫的搜尋函式庫，也就是 ATS、Lucene、Elasticsearch 底下那一層。它把每份文件拆成詞、建索引，幾微秒內回答像 `python bsn -java` 或 `"registered nurse"` 這樣的搜尋。
+一個搜尋工具，就像求職網站上的搜尋框。你打下想找的，例如「會 Python、但不會 Java 的護理師」，它一眨眼就從 10 萬份文件裡找出符合的那幾份，中英文都可以。招聘軟體和大型搜尋引擎，都是蓋在這種工具上面的。
 
 **Picture it / 想像一下:** the index at the back of a textbook. You don't read 600 pages to find "insulin"; you flip to the back and get *pages 12, 48, 213*.
 就像課本最後面的索引：找「胰島素」不用翻 600 頁，翻到最後就知道在第 12、48、213 頁。
