@@ -1,7 +1,8 @@
 # sift — fast search for documents / 快速文件搜尋
 
-**A search engine I built from scratch: it finds the right documents among 100,000 in a fraction of a millisecond, in English and Chinese.**
-**我從零自己寫的搜尋引擎：在 10 萬份文件裡，不到一毫秒就找到要的那幾份，中英文都可以。**
+**A search engine I built from scratch: it finds the right documents among 100,000, in English and Chinese, usually in well under a millisecond.**
+
+**我從零自己寫的搜尋引擎：在 10 萬份中英文文件裡找出要的那幾份，一般搜尋不到一毫秒。**
 
 **Author:** Han Yu (Heidi) Wang · **Date:** 2026-12-07 · **License:** All rights reserved
 Built by Heidi in partnership with Claude. This page is a summary; the code is in a private repository.
